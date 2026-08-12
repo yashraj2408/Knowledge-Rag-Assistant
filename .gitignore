@@ -1,0 +1,15 @@
+.env
+.env.*
+__pycache__/
+.venv/
+venv/
+.vscode/
+.idea/
+*.log
+study_notes_db/
+SSC CGL IMP TOPICS.pdf
+rag_assistant.py
+embedding.py
+agent.py
+study_rag.py
+my_first_agent\req.py
